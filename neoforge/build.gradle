@@ -1,0 +1,16 @@
+plugins {
+    id 'net.neoforged.moddev'
+}
+
+neoForge {
+    enable {
+        version = rootProject.target.neo
+        disableRecompilation = true
+    }
+    mods {
+        tooltipfix { sourceSet sourceSets.main }
+    }
+    runs {
+        client { client() }
+    }
+}

@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="tooltipfix"
+version="${version}"
+displayName="ToolTipFix Continuation"
+description="Wraps long tooltips and respects explicit line breaks."
+authors="kyrptonaught (original ToolTipFix), EthanVisagie (continuation)"
+iconFile="assets/tooltipfix/icon.png"
+displayTest="IGNORE_ALL_VERSION"
+
+[[mixins]]
+config="tooltipfix.mixins.json"
+
+[[dependencies.tooltipfix]]
+modId="minecraft"
+type="required"
+versionRange="${neoRange}"
+side="CLIENT"
+
+[[dependencies.tooltipfix]]
+modId="neoforge"
+type="required"
+versionRange="${neoRange}"
+side="CLIENT"

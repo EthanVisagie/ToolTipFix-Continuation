@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "tooltipfix",
+  "version": "${version}",
+  "name": "ToolTipFix Continuation",
+  "description": "Wraps long tooltips and respects explicit line breaks.",
+  "authors": ["kyrptonaught (original ToolTipFix)", "EthanVisagie (continuation)"],
+  "license": "MIT",
+  "icon": "assets/tooltipfix/icon.png",
+  "environment": "client",
+  "mixins": ["tooltipfix.mixins.json"],
+  "depends": {
+    "fabricloader": ">=${loader}",
+    "minecraft": "${fabricRange}",
+    "java": ">=25"
+  }
+}

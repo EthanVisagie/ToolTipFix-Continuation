@@ -1,10 +1,11 @@
 {
   "required": true,
+  "minVersion": "0.8.7",
   "package": "net.kyrptonaught.tooltipfix.mixin",
-  "compatibilityLevel": "JAVA_21",
+  "compatibilityLevel": "JAVA_25",
   "client": [
-    "FixToolTipMixin",
-    "OrderedTextToolTipAccessor"
+    "ClientTextTooltipAccessor",
+    "GuiGraphicsExtractorMixin"
   ],
   "injectors": {
     "defaultRequire": 1
