@@ -1,53 +1,75 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/Fabric-f16436?style=for-the-badge" alt="Fabric">
+  <img src="https://img.shields.io/badge/NeoForge-f28c28?style=for-the-badge" alt="NeoForge">
+  <img src="https://img.shields.io/badge/Client--Side%20Only-brightgreen?style=for-the-badge" alt="Client-Side Only">
+  <img src="https://img.shields.io/badge/Modpacks-Welcome-brightgreen?style=for-the-badge" alt="Modpacks Welcome">
+  <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License">
+</p>
+
+<p align="center">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/tooltipfix-continuation">
+    <img src="https://img.shields.io/badge/CurseForge-f16436?style=for-the-badge&logo=curseforge&logoColor=white" alt="CurseForge">
+  </a>
+  <a href="https://github.com/EthanVisagie/ToolTipFix-Continuation">
+    <img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://github.com/EthanVisagie/ToolTipFix-Continuation/issues">
+    <img src="https://img.shields.io/badge/Issues-red?style=for-the-badge&logo=github&logoColor=white" alt="Issues">
+  </a>
+</p>
+
+<p align="center">
+  <strong>Unofficial continuation of ToolTipFix for modern Minecraft versions on Fabric and NeoForge.</strong>
+</p>
+
 # ToolTipFix Continuation
 
-ToolTipFix Continuation is an unofficial continuation of [ToolTipFix](https://github.com/kyrptonaught/tooltipfix) by **kyrptonaught**, updated for modern Minecraft on Fabric and NeoForge.
+Stops long item tooltips from running off the edge of your screen. Long lines wrap beside your cursor with their colors and formatting intact, and `\n` breaks onto a new line instead of showing up as raw text.
 
-All credit for the original mod goes to **kyrptonaught**. This fork keeps it working on newer versions of Minecraft.
+Client-side only, with no Fabric API or other dependencies needed.
 
-## What does it do?
-
-ToolTipFix stops long tooltips from running off the edge of the screen.
-
-- Long text wraps to fit beside your cursor and keeps its colours and formatting.
-- `\n` in a tooltip starts a new line instead of showing up as text.
-- It also wraps preformatted tooltips, which Minecraft and NeoForge don't wrap on their own.
-
-**Without the mod**
+**Before**
 
 ![A long tooltip running off the edge of the screen](images/before.png)
 
-**With the mod**
+**After**
 
 ![The same tooltip wrapped to fit on screen](images/after.png)
 
 ## Supported versions
 
+Requires Java 25.
+
 | Minecraft | Fabric Loader | NeoForge |
 | --- | --- | --- |
-| 26.1.2 | 0.19.5 or newer | Tested on 26.1.2.130 |
-| 26.4.1 | 0.20.1 or newer | Tested on 26.4.1.7-beta |
+| 26.4.1 | 0.20.1+ | 26.4.1.7-beta |
+| 26.1.2 | 0.19.5+ | 26.1.2.130 |
 
 ## Installation
 
-1. Install Fabric or NeoForge for your Minecraft version.
-2. Remove the original ToolTipFix if you have it. Both mods use the same ID, so they can't run together.
-3. Put the jar for your loader and Minecraft version in your `mods` folder.
+1. Install Fabric Loader or NeoForge for your Minecraft version.
+2. Remove the original ToolTipFix jar if you have it (both use the `tooltipfix` mod ID).
+3. Put the matching jar in your client's `mods` folder.
 
-The mod is client-side only. Servers don't need it, and neither Fabric API nor a config library is required.
+## Reporting problems
+
+[Open an issue](https://github.com/EthanVisagie/ToolTipFix-Continuation/issues) with your Minecraft version, loader, and log. Please report bugs here rather than on the original ToolTipFix page.
 
 ## Building
 
-You need JDK 25. Pick the Minecraft version with `-Pminecraft_version`:
+Requires JDK 25:
 
-```
-./gradlew -Pminecraft_version=26.1.2 build
+```bash
 ./gradlew -Pminecraft_version=26.4.1 build
+./gradlew -Pminecraft_version=26.1.2 build
 ```
 
-The jars are saved in `fabric/build/libs` and `neoforge/build/libs`.
+Built jars are saved to `fabric/build/libs` and `neoforge/build/libs`.
 
-## License and credits
+## Credits
 
-Original mod by **kyrptonaught**: https://github.com/kyrptonaught/tooltipfix
+ToolTipFix Continuation is an unofficial continuation of [ToolTipFix](https://github.com/kyrptonaught/tooltipfix) by kyrptonaught. All credit for the original mod goes to kyrptonaught.
 
-Licensed under the [MIT License](LICENSE), the same as the original.
+## License
+
+Released under the [MIT License](LICENSE).
